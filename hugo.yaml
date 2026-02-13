@@ -1,0 +1,27 @@
+baseURL: https://duy-nguyen.com
+languageCode: en-us
+title: Duy Nguyen
+theme: ["PaperMod"]
+params:
+  homeInfoParams:
+    Title: Hi, I'm Duy Nguyen
+    Content: "About me: "
+languages:
+  en:
+    languageName: English
+    weight: 1
+    taxonomies:
+      category: categories
+      tag: tags
+      series: series
+    menu:
+      main:
+        - name: Curriculum Vitae
+          url: /files/2025_10_08_Curriculum_Vitae.pdf
+          weight: 4
+        - name: Reading Lists
+          url: readings
+          weight: 4
+        - name: Archive
+          url: archives
+          weight: 5
